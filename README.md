@@ -26,3 +26,6 @@ DELETE /api/users/{id}
 
 ```bash
 dotnet run
+
+Import Postman collection to test API:
+UserManagementApi.postman_collection.json
