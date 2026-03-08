@@ -1,0 +1,144 @@
+{
+  "info": {
+    "_postman_id": "293b2b42-b414-4169-ac81-bcaa1acb1492",
+    "name": "UserManagementApi",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "30898123",
+    "_collection_link": "https://go.postman.co/collection/30898123-293b2b42-b414-4169-ac81-bcaa1acb1492?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "https://localhost:7238/api/users",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:7238/api/users",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7238",
+          "path": [
+            "api",
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:7238/api/users/4",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:7238/api/users/4",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7238",
+          "path": [
+            "api",
+            "users",
+            "4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:7238/api/users",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Mike\",\r\n    \"contactNo\": \"0505050505\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:7238/api/Users",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7238",
+          "path": [
+            "api",
+            "Users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:7238/api/users/4",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": " {\r\n    \"name\": \"Mike\",\r\n    \"contactNo\": \"0303030303\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:7238/api/Users/4",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7238",
+          "path": [
+            "api",
+            "Users",
+            "4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:7238/api/users/3",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:7238/api/users/3",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7238",
+          "path": [
+            "api",
+            "users",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
